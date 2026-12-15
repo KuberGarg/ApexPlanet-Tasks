@@ -1,0 +1,40 @@
+APEXPLANET INTERNSHIP - TASK 1
+DATA QUALITY ASSESSMENT
+
+Worksheet assessed: Sales_Dataset
+Original dataset shape: 1000 rows x 12 columns
+
+Missing values by column:
+  - Order_ID: 0
+  - Order_Date: 0
+  - Customer_ID: 0
+  - Customer_Name: 0
+  - Age: 20
+  - Gender: 0
+  - City: 13
+  - Product: 0
+  - Category: 0
+  - Quantity: 0
+  - Unit_Price: 0
+  - Total_Sales: 0
+
+Total missing values: 33
+Exact duplicate rows: 0
+Repeated Order_ID rows (keep=False): 9
+Repeated Order_ID count after first occurrence: 8
+
+Cleaning actions applied:
+- Filled missing Age values with the median.
+- Filled missing City values with the mode (most frequent city).
+- Removed exact duplicate rows only.
+- Removed leading/trailing spaces from text columns.
+- Converted Order_Date to datetime where the column exists; invalid dates become missing.
+
+Important notes:
+- Repeated Order_ID values were not deleted because they may represent legitimate records.
+- Outliers were assessed but not automatically removed.
+- Missing-value imputation choices should be reviewed with business context.
+
+Cleaned dataset shape: 1000 rows x 12 columns
+Missing values remaining after cleaning: 0
+Exact duplicate rows remaining after cleaning: 0
